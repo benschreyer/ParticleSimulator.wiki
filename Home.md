@@ -12,7 +12,7 @@ Depressurization of a container in a vacuum:
 Sand surface tension:
 ![sandsurfacetension](https://cdn.discordapp.com/attachments/467356258253406211/708096123289731082/unknown.png)
 
-Cloth Simulation
+Cloth Simulation:
 ![clothsimulation](https://raw.githubusercontent.com/benschreyer/ParticleSimulator/master/clothsimulation_schreyer.JPG)
 
 
