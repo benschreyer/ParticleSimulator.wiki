@@ -1,8 +1,8 @@
-GPU accelerated Newtonian particle simulation. Uses 3d hashing to make collision detection O(n). Can simulate ideal gas or a pile of sand if you change parameters and equations for resolving collision.
+GPU accelerated Newtonian particle simulation. Uses 3d hashing to make collision detection O(n). Can simulate gas or a pile of sand if you change parameters and equations for resolving collision.
 ![graph](https://raw.githubusercontent.com/benschreyer/ParticleSimulator/master/linearparticles.PNG)
 ### Here are some example simulations:
 
-Ideal Gas:
+Gas:
 ![idealgas](https://benschreyer.github.io/sim.png)
 
 Depressurization of a container in a vacuum:
